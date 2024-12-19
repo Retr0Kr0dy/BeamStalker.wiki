@@ -10,5 +10,5 @@ It either generate a random BSSID with a given charset, or use a specific string
 
 ### Args
 
-* Charset: Hiragana (あいう), Katakana (アイウ), Cyrillic (ЖБЮ)
-* Start attack
+* **Charset**: Hiragana (あいう), Katakana (アイウ), Cyrillic (ЖБЮ)
+* **Start attack**
