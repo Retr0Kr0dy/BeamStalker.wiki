@@ -5,7 +5,7 @@
 * [Apps][apps]
   * [Wifi][wifi]
     * [Beacon Spam][beaconspam]
-    * [deauther][deauther]
+    * [Deauther][deauther]
 
 [home]: https://github.com/Retr0Kr0dy/BeamStalker/wiki/Home
 [setup]: https://github.com/Retr0Kr0dy/BeamStalker/wiki/Setup
