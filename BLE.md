@@ -1,0 +1,1 @@
+Currently not much except adv spam but will implement sniffer, and some captive mitm
