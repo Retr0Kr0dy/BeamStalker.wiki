@@ -16,11 +16,10 @@ git clone https://github.com/Retr0Kr0dy/BeamStalker
 
 Then prepare your project (Here you can choose settings for your specific hardware):
 
-> example for M5Cardputer
+### example for M5Cardputer
 
 ```sh
 cd BeamStalker/Firmwares/BeamStalker # go to the project directory
-idf.py add-dependency "m5stack/m5unified" # Required for M5Cardputer lib
 idf.py set-target esp32s3 # For M5 StampS3
 idf.py menuconfig
 ```
@@ -30,6 +29,9 @@ In menuconfig, we need to :
 - Use custom partition.csv (Main -> Partition Table -> Partition Table)
 
 Then you can build the project : 
+
+> [!NOTE]
+> Currently on v0.2 you can ignore all these step (as there is a sdkconfig file), you just need to achieve the wsl bypass before you can compile.
 
 ```sh
 idf.py build
