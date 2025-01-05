@@ -6,6 +6,7 @@
   * [WiFi][wifi]
     * [Beacon Spam][beaconspam]
     * [Deauther][deauther]
+    * [Wifi Sniffer][wifisniffer]
   * [BLE][ble]
     * [BLE Spam][blespam]
 
@@ -18,3 +19,4 @@
 [deauther]: https://github.com/Retr0Kr0dy/BeamStalker/wiki/Deauther
 [ble]: https://github.com/Retr0Kr0dy/BeamStalker/wiki/ble
 [blespam]: https://github.com/Retr0Kr0dy/BeamStalker/wiki/BLESpam
+[wifisniffer]: https://github.com/Retr0Kr0dy/BeamStalker/wiki/WifiSniffer
