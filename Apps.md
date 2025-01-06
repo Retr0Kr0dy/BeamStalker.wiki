@@ -3,7 +3,7 @@ Current app:
 * Wifi
   * Beacon Spam
   * Deauther
-  * Sniffer
+  * Wifi Sniffer
 * Bluetooth
   * BLE Spam
 * SubGhz (upcoming)
