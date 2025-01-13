@@ -1,6 +1,6 @@
 Right now, the project is built using esp-idf, so you'll either want to work with that or tweak it to fit your IDE.
 
-You can build the whole project with `esp-idf >= v4 (tested)` , but if you're using M5Stack hardware, you'll need to stick with `esp-idf < v5`. It seems that `M5.Power.getBatteryLevel()` nd some other features only play nice with versions up to 4.4 (that's what we've tested).
+You can build the whole project with `esp-idf >= v4 (tested)` , but if you're using M5Stack hardware, you'll need to stick with `esp-idf < v5`. It seems that `M5.Power.getBatteryLevel()` and some other features only play nice with versions up to 4.4 (that's what I've tested).
 
 ## Install esp-idf v4.4
 
